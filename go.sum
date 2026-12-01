@@ -19,8 +19,8 @@ github.com/git-pkgs/bibtex v0.1.0 h1:G855pDj1/+6Vwzq0UufQyRscY1DTgL9P0DfrozkubHU
 github.com/git-pkgs/bibtex v0.1.0/go.mod h1:6y8kbaIpeP/Ori1v8qy7eEebB+GOCDZYeiG0ylbCpGA=
 github.com/git-pkgs/brief v0.15.0 h1:Lyrf+l7NuiH4pfzcKOfWxF6RtxQ9mPy1q5ldDJxhsHg=
 github.com/git-pkgs/brief v0.15.0/go.mod h1:ro3a7cRRg/Zyja4ss91YsozNPfACCJeBEYdsRxDwvwU=
-github.com/git-pkgs/changelog v0.2.1 h1:xQ6j4Zg3/JJ8zevD/eG7ff7vhLRALN9hTri5UZivIIs=
-github.com/git-pkgs/changelog v0.2.1/go.mod h1:mKDtTTEk6UucEH98JiqowF+bIDfL6QTxH0pfO5j1UNE=
+github.com/git-pkgs/changelog v0.3.0 h1:l+N9vhKnzylqsVQPsZy3+ChwvCIVhO897ctkeuYG/Co=
+github.com/git-pkgs/changelog v0.3.0/go.mod h1:1pTd3C1pwaBbotiTQk4l+BhGZASYxXVzLWEQKIxclH4=
 github.com/git-pkgs/citation v0.1.0 h1:0toQBjxVOtaUsxRtcDJL9uZ6SYFb6IgbHgKpTpP0cv0=
 github.com/git-pkgs/citation v0.1.0/go.mod h1:4vrS78/jjHeusS+eozjP/d3pX2NogEi1R/7gLVqkgqs=
 github.com/git-pkgs/clone v0.7.8 h1:nCKxOWvpE8+lwsYT7PNZEGQt71uuhiz/tSQ6MAgBCaM=
