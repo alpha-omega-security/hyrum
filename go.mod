@@ -11,7 +11,7 @@ require (
 	github.com/git-pkgs/clone v0.7.8
 	github.com/git-pkgs/dependents v0.2.0
 	github.com/git-pkgs/enrichment v0.7.5
-	github.com/git-pkgs/managers v0.13.0
+	github.com/git-pkgs/managers v0.14.0
 	github.com/git-pkgs/manifests v0.13.0
 	github.com/git-pkgs/outline v0.2.5
 	github.com/git-pkgs/provides v0.2.1
@@ -31,7 +31,7 @@ require (
 	github.com/git-pkgs/bibtex v0.1.0 // indirect
 	github.com/git-pkgs/citation v0.1.0 // indirect
 	github.com/git-pkgs/codemeta v0.3.0 // indirect
-	github.com/git-pkgs/gitignore v1.3.0 // indirect
+	github.com/git-pkgs/gitignore v1.4.0 // indirect
 	github.com/git-pkgs/licensecheck v0.4.1 // indirect
 	github.com/git-pkgs/magic v0.6.0 // indirect
 	github.com/git-pkgs/pom v0.1.9 // indirect
