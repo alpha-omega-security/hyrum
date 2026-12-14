@@ -13,7 +13,7 @@ import (
 // DefaultRunnerImage bundles the harness backends (claude, codex, copilot,
 // opencode), brief, git-pkgs, git, and python. It is built from
 // alpha-omega-security/scrutineer/Dockerfile.runner on each push to main.
-const DefaultRunnerImage = "ghcr.io/alpha-omega-security/scrutineer-runner@sha256:c767b8697dbc1683efac05b47a0467785577a1f3d95cbe2b6940ad1ab0410e7a"
+const DefaultRunnerImage = "ghcr.io/alpha-omega-security/scrutineer-runner@sha256:e674df764aa0f0b9466b0d800f067d803455574aacb6fdb23dc8378ef76c100b"
 
 // Runner runs one skill and returns its parsed output. HostRunner and
 // ContainerRunner both satisfy it so the pipeline can switch on a flag.
