@@ -5,7 +5,7 @@ go 1.26.7
 toolchain go1.27.5
 
 require (
-	github.com/alpha-omega-security/harness v0.1.21
+	github.com/alpha-omega-security/harness v0.1.22
 	github.com/git-pkgs/brief v0.15.0
 	github.com/git-pkgs/changelog v0.3.0
 	github.com/git-pkgs/clone v0.7.8
